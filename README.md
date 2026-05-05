@@ -14,6 +14,9 @@ models.py + database.py (bazaga saqlaydi)
 ↓
 Javob qaytariladi
 
+=====================================
+
+# scheme.py file working steps
 
 Foydalanuvchi yuboradi:
 {"original_url": "https://google.com"}
@@ -30,3 +33,14 @@ URLResponse formatida javob qaytadi:
 "created_at": "2024-01-01T10:00:00",
 "click_count": 0
 }
+
+======================================
+
+# utils.py file working steps
+
+Kod yaratiladi: "abc123"
+        ↓
+Bazada bormi? tekshiriladi
+        ↓
+Bor → yangi kod yaratadi (while takrorlaydi)
+Yo'q → shu kodni qaytaradi ✅
