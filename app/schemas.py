@@ -21,7 +21,7 @@ class URLResponse(BaseModel):
 
 # for click_count
 class URLStats(BaseModel):
-    short_Code: str
+    short_code: str
     original_url: str
     click_count: int
     created_at: datetime

@@ -3,7 +3,7 @@ from fastapi.responses import RedirectResponse
 from sqlalchemy.orm import Session
 from .. import models, schemas
 from ..database import get_db
-from ..utils import generate_short_code
+from ..utils import create_unqiue_short_code
 
 router = APIRouter()
 
@@ -11,7 +11,7 @@ router = APIRouter()
 # create short URL
 @router.post("/shorten", response_model=schemas.URLResponse)
 def create_shorter_url(url: schemas.URLcreate, db: Session = Depends(get_db)):
-    short_code = generate_short_code(db)
+    short_code = create_unqiue_short_code(db)
     db_url = models.URL(
         original_url=str(url.original_url),
         short_code=short_code
