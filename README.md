@@ -44,3 +44,5 @@ Bazada bormi? tekshiriladi
         ↓
 Bor → yangi kod yaratadi (while takrorlaydi)
 Yo'q → shu kodni qaytaradi ✅
+
+we will do something today 
